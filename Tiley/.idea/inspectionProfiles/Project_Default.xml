@@ -1,0 +1,203 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="blinker" />
+          <option value="click" />
+          <option value="Flask" />
+          <option value="itsdangerous" />
+          <option value="Jinja2" />
+          <option value="MarkupSafe" />
+          <option value="Werkzeug" />
+          <option value="certifi" />
+          <option value="charset-normalizer" />
+          <option value="idna" />
+          <option value="requests" />
+          <option value="urllib3" />
+          <option value="kafka-python" />
+          <option value="anyio" />
+          <option value="apsw" />
+          <option value="archspec" />
+          <option value="argcomplete" />
+          <option value="attrs" />
+          <option value="babel" />
+          <option value="beautifulsoup4" />
+          <option value="blivet" />
+          <option value="blivet-gui" />
+          <option value="boltons" />
+          <option value="boto3" />
+          <option value="botocore" />
+          <option value="Brlapi" />
+          <option value="cffi" />
+          <option value="chardet" />
+          <option value="click-plugins" />
+          <option value="colorama" />
+          <option value="conda" />
+          <option value="conda-libmamba-solver" />
+          <option value="conda-package-handling" />
+          <option value="conda_package_streaming" />
+          <option value="crypt_r" />
+          <option value="css-parser" />
+          <option value="cupshelpers" />
+          <option value="dasbus" />
+          <option value="dbus-python" />
+          <option value="dbus_next" />
+          <option value="defusedxml" />
+          <option value="distro" />
+          <option value="dnf" />
+          <option value="dnspython" />
+          <option value="docopt" />
+          <option value="evdev" />
+          <option value="fedora-third-party" />
+          <option value="feedparser" />
+          <option value="file-magic" />
+          <option value="frozendict" />
+          <option value="h11" />
+          <option value="html2text" />
+          <option value="html5-parser" />
+          <option value="html5lib" />
+          <option value="httpcore" />
+          <option value="httpx" />
+          <option value="humanize" />
+          <option value="ifaddr" />
+          <option value="initial-setup" />
+          <option value="iso639" />
+          <option value="jeepney" />
+          <option value="jmespath" />
+          <option value="jsonpatch" />
+          <option value="jsonpointer" />
+          <option value="jsonschema" />
+          <option value="jsonschema-specifications" />
+          <option value="langtable" />
+          <option value="libcomps" />
+          <option value="libdnf" />
+          <option value="libdnf5" />
+          <option value="libmambapy" />
+          <option value="louis" />
+          <option value="lutris" />
+          <option value="lxml" />
+          <option value="lxml_html_clean" />
+          <option value="Markdown" />
+          <option value="mechanize" />
+          <option value="menuinst" />
+          <option value="moddb" />
+          <option value="msgpack" />
+          <option value="netifaces" />
+          <option value="nftables" />
+          <option value="numpy" />
+          <option value="odfpy" />
+          <option value="olefile" />
+          <option value="packaging" />
+          <option value="perf" />
+          <option value="pexpect" />
+          <option value="pid" />
+          <option value="pillow" />
+          <option value="platformdirs" />
+          <option value="pluggy" />
+          <option value="ply" />
+          <option value="productmd" />
+          <option value="progressbar2" />
+          <option value="protobuf" />
+          <option value="psutil" />
+          <option value="ptyprocess" />
+          <option value="pwquality" />
+          <option value="py4j" />
+          <option value="PyAudio" />
+          <option value="pycairo" />
+          <option value="pychm" />
+          <option value="pycosat" />
+          <option value="pycparser" />
+          <option value="pycups" />
+          <option value="pyenchant" />
+          <option value="pygdbmi" />
+          <option value="pygit2" />
+          <option value="Pygments" />
+          <option value="PyGObject" />
+          <option value="pyinotify" />
+          <option value="pykwalify" />
+          <option value="PyMuPDF" />
+          <option value="pyparted" />
+          <option value="pypresence" />
+          <option value="PyQt5" />
+          <option value="PyQt5_sip" />
+          <option value="PyQt6" />
+          <option value="PyQt6-WebEngine" />
+          <option value="PyQt6_sip" />
+          <option value="PySocks" />
+          <option value="python-augeas" />
+          <option value="python-dateutil" />
+          <option value="python-linux-procfs" />
+          <option value="python-meh" />
+          <option value="python-utils" />
+          <option value="pyudev" />
+          <option value="pyxdg" />
+          <option value="PyYAML" />
+          <option value="RapidFuzz" />
+          <option value="referencing" />
+          <option value="regex" />
+          <option value="requests-file" />
+          <option value="requests-ftp" />
+          <option value="rpds-py" />
+          <option value="rpm" />
+          <option value="rpmautospec" />
+          <option value="rpmautospec-core" />
+          <option value="ruamel.yaml" />
+          <option value="ruamel.yaml.clib" />
+          <option value="s3transfer" />
+          <option value="sentry-sdk" />
+          <option value="setools" />
+          <option value="setuptools" />
+          <option value="sgmllib3k" />
+          <option value="simpleaudio" />
+          <option value="simpleline" />
+          <option value="six" />
+          <option value="sniffio" />
+          <option value="sos" />
+          <option value="soupsieve" />
+          <option value="speedtest-cli" />
+          <option value="systemd-python" />
+          <option value="tqdm" />
+          <option value="typing_extensions" />
+          <option value="webencodings" />
+          <option value="west" />
+          <option value="wheel" />
+          <option value="xkbregistry" />
+          <option value="xxhash" />
+          <option value="zeroconf" />
+          <option value="zstandard" />
+          <option value="booktype" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPep8Inspection" enabled="true" level="INFORMATION" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list>
+          <option value="E302" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPep8NamingInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list>
+          <option value="N803" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyStubPackagesAdvertiser" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="scipy" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="redis.*" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
